@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Qr Scan (com.tz.monster.qr.scan.master)</title>
+  <style>
+    :root {
+      --ink: #142a2a;
+      --muted: #5d706e;
+      --teal: #087e78;
+      --teal-dark: #123b38;
+      --mint: #dff4ef;
+      --line: #dce8e5;
+      --bg: #f3f7f6;
+      --card: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.68;
+    }
+    header {
+      background: radial-gradient(ellipse at 90% 20%, #16796e, transparent 60%), var(--teal-dark);
+      color: #fff;
+      padding: 40px 20px 34px;
+    }
+    .wrap {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    .brand-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .logo-mark {
+      width: 48px;
+      height: 48px;
+      border-radius: 15px;
+      background: linear-gradient(145deg, #27c5ad, #087e78);
+      display: grid;
+      place-items: center;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+      flex-shrink: 0;
+    }
+    .logo-mark svg {
+      width: 26px;
+      height: 26px;
+      stroke: #fff;
+      fill: none;
+      stroke-width: 2.3;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .brand h1 {
+      margin: 0;
+      font-size: 24px;
+      letter-spacing: -0.02em;
+    }
+    .brand p {
+      margin: 2px 0 0;
+      font-size: 13px;
+      color: #cdebe4;
+    }
+    .lang-switch {
+      display: inline-flex;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: 999px;
+      padding: 4px;
+      gap: 4px;
+    }
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: #e2f5f0;
+      padding: 7px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: #ffffff;
+      color: var(--teal-dark);
+    }
+    main {
+      padding: 28px 20px 60px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      padding: 32px;
+      box-shadow: 0 12px 36px rgba(18, 59, 56, 0.06);
+    }
+    .meta-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 22px;
+      padding: 14px 18px;
+      background: #f6fbf9;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 24px;
+    }
+    .meta-bar strong { color: var(--ink); }
+    h2 {
+      font-size: 19px;
+      color: var(--teal-dark);
+      margin: 28px 0 10px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--line);
+    }
+    h3 {
+      font-size: 15px;
+      margin: 18px 0 6px;
+      color: var(--ink);
+    }
+    p, li { font-size: 14.5px; color: #243b39; }
+    ul { padding-left: 20px; margin: 8px 0 14px; }
+    li { margin-bottom: 6px; }
+    .table-wrap { overflow-x: auto; margin: 14px 0; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+    }
+    th, td {
+      border: 1px solid var(--line);
+      padding: 11px 13px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: #f1f8f6;
+      color: var(--teal-dark);
+      font-weight: 700;
+    }
+    .highlight {
+      background: var(--mint);
+      border-left: 4px solid var(--teal);
+      padding: 13px 16px;
+      border-radius: 10px;
+      font-size: 14px;
+      margin: 16px 0;
+    }
+    a { color: var(--teal); word-break: break-all; }
+    code {
+      background: #eef5f3;
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 13px;
+    }
+    .lang-section { display: none; }
+    .lang-section.active { display: block; }
+    footer {
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--muted);
+      padding: 0 20px 36px;
+    }
+    @media (max-width: 600px) {
+      .card { padding: 20px 16px; }
+      header { padding: 28px 16px 24px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap brand-row">
+      <div class="brand">
+        <div class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24">
+            <path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2"/>
+            <rect x="8" y="8" width="3.5" height="3.5" rx="0.7"/>
+            <rect x="12.5" y="8" width="3.5" height="3.5" rx="0.7"/>
+            <rect x="8" y="12.5" width="3.5" height="3.5" rx="0.7"/>
+            <path d="M13 13h3v3h-3z"/>
+          </svg>
+        </div>
+        <div>
+          <h1>Qr Scan — Privacy Policy</h1>
+          <p>SCAN · CREATE · SAVE &nbsp;|&nbsp; Package: com.tz.monster.qr.scan.master</p>
+        </div>
+      </div>
+      <div class="lang-switch" role="tablist" aria-label="Language selector">
+        <button class="lang-btn active" data-lang="en" onclick="setLang('en')">English</button>
+        <button class="lang-btn" data-lang="vi" onclick="setLang('vi')">Tiếng Việt</button>
+        <button class="lang-btn" data-lang="zh" onclick="setLang('zh')">简体中文</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="card">
+      <!-- ==================== ENGLISH ==================== -->
+      <section id="sec-en" class="lang-section active" lang="en">
+        <div class="meta-bar">
+          <span><strong>Application:</strong> Qr Scan</span>
+          <span><strong>Package ID:</strong> <code>com.tz.monster.qr.scan.master</code></span>
+          <span><strong>Effective Date:</strong> December 7, 2026</span>
+          <span><strong>Last Updated:</strong> December 7, 2026</span>
+        </div>
+
+        <p>
+          Thank you for using <strong>Qr Scan</strong> ("the App", "we", "our", or "us"). We respect your privacy and are committed to protecting your personal information transparently. This Privacy Policy explains what information is processed when you use Qr Scan, how device permissions and third-party SDKs work, and how you can exercise control over your data and ad preferences at any time.
+        </p>
+
+        <div class="highlight">
+          <strong>Core Privacy Principle:</strong> Qr Scan does <strong>not</strong> require user registration or login. Live camera frames, gallery images you select for barcode decoding, generated QR codes, and your scan history (up to 200 items) are processed and stored <strong>locally on your device</strong> — never uploaded to our own servers.
+        </div>
+
+        <h2>1. Information We Process &amp; On-Device Storage</h2>
+        <ul>
+          <li><strong>Camera Preview Frames:</strong> Used solely in real-time device memory (via Android CameraX &amp; offline ZXing decoder) to detect QR codes and barcodes. Video frames and photos are neither recorded nor transmitted off your device.</li>
+          <li><strong>Selected or Shared Images:</strong> When you pick an image using the system Photo Picker or share an image to Qr Scan, the image is decoded locally on your device and discarded from memory immediately afterward.</li>
+          <li><strong>Scan &amp; Creation History:</strong> Codes you scan or save are stored locally in an on-device Room database (capped at 200 entries) along with your app preferences (theme, language, vibration) in local DataStore. You can clear all history anytime in <strong>Settings → Clear history</strong> or by uninstalling the App.</li>
+          <li><strong>Exported Files (PNG &amp; CSV):</strong> High-resolution QR PNG images and UTF-8 CSV history exports are created only when you explicitly tap Save or Share.</li>
+        </ul>
+
+        <h2>2. Device Permissions Explained</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Permission</th>
+                <th>When Requested</th>
+                <th>Purpose</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>android.permission.CAMERA</code></td>
+                <td>Runtime (only when opening the live camera scanner)</td>
+                <td>Scan QR codes and barcodes in real time and toggle camera flashlight. Denying Camera permission still allows scanning images from the gallery and generating QR codes.</td>
+              </tr>
+              <tr>
+                <td><code>android.permission.INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code></td>
+                <td>Install-time (standard network access)</td>
+                <td>Request and display advertisements via HUAWEI Ads SDK (Petal Ads), load ad consent options, and open external web links only when initiated by you.</td>
+              </tr>
+              <tr>
+                <td><code>android.permission.VIBRATE</code></td>
+                <td>Install-time</td>
+                <td>Provide short haptic feedback when a code is recognized (can be turned off in Settings).</td>
+              </tr>
+              <tr>
+                <td><code>android.permission.WRITE_EXTERNAL_STORAGE</code> (<code>maxSdkVersion="28"</code>)</td>
+                <td>Android 9 (API 28) and below only</td>
+                <td>Save generated QR PNG images to your photo gallery on legacy Android devices. On Android 10+, Scoped Storage (<code>MediaStore</code>) is used without requesting storage permission.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>3. Third-Party SDK Disclosure (Huawei Petal Ads)</h2>
+        <p>
+          To keep Qr Scan free to use, the App integrates the official advertising and consent SDK provided by Huawei. Please review the details below:
+        </p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>SDK Name &amp; Provider</th>
+                <th>Data Collected / Processed</th>
+                <th>Purpose &amp; Behavior</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <strong>HUAWEI Ads SDK (Petal Ads SDK)</strong><br/>
+                  (<code>com.huawei.hms:ads-prime</code> &amp; <code>ads-consent</code>)<br/><br/>
+                  <strong>Provider:</strong> Huawei Software Technologies Co., Ltd.
+                </td>
+                <td>
+                  <ul>
+                    <li>Open Anonymous Device Identifier (<strong>OAID</strong>)</li>
+                    <li>Device information (device model, OS version, screen resolution, language/region settings)</li>
+                    <li>Network information (IP address, network connection type, carrier, WLAN status)</li>
+                    <li>App basic information, device sensor parameters, and ad interaction events (ad views, clicks, and conversions)</li>
+                  </ul>
+                </td>
+                <td>
+                  <ul>
+                    <li>Delivering Banner, Native, Interstitial, Rewarded, or Splash advertisements</li>
+                    <li>Collecting and managing user ad consent in applicable regions (EEA/UK and other regulated jurisdictions)</li>
+                    <li>Ad performance measurement and anti-fraud protection</li>
+                    <li><strong>App Launch Notice:</strong> When you tap or interact with an advertisement, the SDK may launch <strong>Huawei AppGallery</strong> or <strong>HMS Core (APK)</strong> to display the advertised app or complete an action you requested.</li>
+                  </ul>
+                  Official Privacy Statement:<br/>
+                  <a href="https://developer.huawei.com/consumer/en/doc/development/HMSCore-Guides/sdk-data-security-0000001050044967" target="_blank" rel="noopener noreferrer">HUAWEI Ads SDK Personal Data Processing Information</a>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>4. Managing Ad Privacy &amp; Withdrawing Consent</h2>
+        <ul>
+          <li><strong>In-App Consent Control:</strong> You can review your advertising preferences, switch between personalized and non-personalized ads, or withdraw your consent at any time inside Qr Scan by navigating to <strong>Settings → Ad privacy</strong>.</li>
+          <li><strong>System OAID Control (Huawei / HarmonyOS / Android):</strong> You can disable personalized ads or reset your OAID at the operating-system level under your phone's <strong>Settings → Privacy → Ads and privacy</strong> (or <em>Settings → HMS Core → Ads</em>).</li>
+        </ul>
+
+        <h2>5. Data Retention, Security &amp; External Links</h2>
+        <p>
+          Local scan history remains solely on your device until you delete individual items, tap <strong>Clear history</strong> in Settings, or uninstall the App. When scanning QR codes that point to third-party websites, Wi-Fi networks, or external apps, Qr Scan displays domain and protocol indicators (such as unencrypted HTTP warnings) to assist you, but we do not control third-party destinations once you leave the App.
+        </p>
+
+        <h2>6. Children's Privacy</h2>
+        <p>
+          Qr Scan is a general-audience utility application and is not directed to children under the age of 13 (or the equivalent minimum age in your jurisdiction). We configure ad requests accordingly and do not knowingly collect personal data from children.
+        </p>
+
+        <h2>7. Changes to This Policy &amp; Contact Us</h2>
+        <p>
+          We may update this Privacy Policy periodically to reflect app improvements or regulatory requirements. The revised date at the top of this page indicates the latest version. If you have any privacy questions, requests, or feedback regarding <strong>Qr Scan</strong> (<code>com.tz.monster.qr.scan.master</code>), please contact us at:
+        </p>
+        <ul>
+          <li><strong>Developer / Publisher:</strong> TZ Monster Studio</li>
+          <li><strong>Support Email:</strong> <a href="mailto:thanhnguyen9908@gmail.com">thanhnguyen9908@gmail.com</a></li>
+        </ul>
+      </section>
+
+      <!-- ==================== VIETNAMESE ==================== -->
+      <section id="sec-vi" class="lang-section" lang="vi">
+        <div class="meta-bar">
+          <span><strong>Ứng dụng:</strong> Qr Scan</span>
+          <span><strong>Mã gói (Package ID):</strong> <code>com.tz.monster.qr.scan.master</code></span>
+          <span><strong>Ngày hiệu lực:</strong> 07/12/2026</span>
+          <span><strong>Cập nhật lần cuối:</strong> 07/12/2026</span>
+        </div>
+
+        <p>
+          Cảm ơn bạn đã sử dụng ứng dụng <strong>Qr Scan</strong> ("Ứng dụng", "chúng tôi"). Chúng tôi tôn trọng quyền riêng tư và cam kết bảo vệ dữ liệu của người dùng một cách minh bạch. Chính sách Quyền riêng tư này giải thích rõ loại dữ liệu nào được xử lý khi bạn dùng Qr Scan, mục đích của từng quyền thiết bị, SDK bên thứ ba được tích hợp và cách bạn chủ động kiểm soát hoặc rút lại sự đồng ý bất cứ lúc nào.
+        </p>
+
+        <div class="highlight">
+          <strong>Nguyên tắc bảo mật cốt lõi:</strong> Qr Scan <strong>không</strong> yêu cầu đăng ký tài khoản hay đăng nhập. Hình ảnh từ ống kính camera, ảnh bạn chọn từ thư viện để giải mã, mã QR bạn tạo và lịch sử quét (tối đa 200 mục) đều được xử lý và lưu trữ <strong>cục bộ ngay trên thiết bị của bạn</strong> — không tải lên máy chủ riêng của nhà phát triển.
+        </div>
+
+        <h2>1. Dữ Liệu Được Xử Lý &amp; Lưu Trữ Cục Bộ</h2>
+        <ul>
+          <li><strong>Khung hình Camera thời gian thực:</strong> Chỉ được đọc tạm thời trong bộ nhớ RAM (thông qua Android CameraX và bộ giải mã ngoại tuyến ZXing) để nhận diện mã QR và mã vạch. Ứng dụng không quay video, không chụp lén và không gửi hình ảnh ra khỏi thiết bị.</li>
+          <li><strong>Ảnh chọn từ Thư viện hoặc Chia sẻ sang ứng dụng:</strong> Khi bạn chọn ảnh qua trình Photo Picker của hệ thống hoặc chia sẻ ảnh từ ứng dụng khác sang Qr Scan, ảnh được giải mã ngay trên thiết bị và giải phóng khỏi bộ nhớ ngay sau đó.</li>
+          <li><strong>Lịch sử Quét &amp; Cài đặt:</strong> Các mã đã lưu được cất giữ cục bộ trong cơ sở dữ liệu Room trên máy (tối đa 200 bản ghi) cùng tùy chọn giao diện sáng/tối, ngôn ngữ và rung trong DataStore. Bạn có thể xóa sạch bất kỳ lúc nào tại <strong>Cài đặt → Xóa lịch sử</strong> hoặc gỡ cài đặt ứng dụng.</li>
+          <li><strong>Tệp xuất ra (Ảnh PNG &amp; CSV):</strong> Chỉ được khởi tạo khi bạn chủ động bấm nút Lưu ảnh PNG hoặc Xuất lịch sử CSV.</li>
+        </ul>
+
+        <h2>2. Giải Trình Quyền Truy Cập Thiết Bị</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Quyền hệ thống</th>
+                <th>Thời điểm yêu cầu</th>
+                <th>Mục đích sử dụng</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>android.permission.CAMERA</code></td>
+                <td>Khi người dùng mở màn hình quét trực tiếp</td>
+                <td>Nhận diện mã QR/Barcode qua ống kính và bật/tắt đèn pin trợ sáng. Nếu từ chối quyền Camera, bạn vẫn dùng được tính năng Quét từ ảnh và Tạo mã QR.</td>
+              </tr>
+              <tr>
+                <td><code>android.permission.INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code></td>
+                <td>Cấp tự động lúc cài đặt (quyền mạng cơ bản)</td>
+                <td>Tải và hiển thị quảng cáo từ HUAWEI Ads SDK (Petal Ads), tải biểu mẫu đồng ý quyền riêng tư và mở trang web bên ngoài khi bạn bấm chọn.</td>
+              </tr>
+              <tr>
+                <td><code>android.permission.VIBRATE</code></td>
+                <td>Cấp tự động lúc cài đặt</td>
+                <td>Rung phản hồi ngắn khi quét trúng mã (bật/tắt tùy ý trong Cài đặt).</td>
+              </tr>
+              <tr>
+                <td><code>android.permission.WRITE_EXTERNAL_STORAGE</code> (<code>maxSdkVersion="28"</code>)</td>
+                <td>Chỉ áp dụng cho máy Android 9 trở xuống</td>
+                <td>Lưu ảnh mã QR định dạng PNG vào thư viện ảnh trên Android đời cũ. Từ Android 10 trở lên, ứng dụng dùng <code>MediaStore</code> không xin quyền bộ nhớ.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>3. Khai Báo SDK Bên Thứ Ba (Huawei Petal Ads)</h2>
+        <p>
+          Để duy trì cung cấp ứng dụng miễn phí, Qr Scan tích hợp bộ SDK quảng cáo và quản lý sự đồng ý chính thức từ Huawei:
+        </p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Tên SDK &amp; Nhà cung cấp</th>
+                <th>Dữ liệu thu thập / xử lý</th>
+                <th>Mục đích &amp; Cơ chế hoạt động</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <strong>HUAWEI Ads SDK (Petal Ads SDK)</strong><br/>
+                  (<code>com.huawei.hms:ads-prime</code> &amp; <code>ads-consent</code>)<br/><br/>
+                  <strong>Nhà cung cấp:</strong> Huawei Software Technologies Co., Ltd.
+                </td>
+                <td>
+                  <ul>
+                    <li>Mã định danh thiết bị ẩn danh mở (<strong>OAID</strong>)</li>
+                    <li>Thông tin thiết bị (kiểu máy, phiên bản hệ điều hành, độ phân giải màn hình, ngôn ngữ/khu vực)</li>
+                    <li>Thông tin mạng (địa chỉ IP, loại kết nối mạng, nhà mạng, trạng thái WLAN)</li>
+                    <li>Thông tin cơ bản của ứng dụng, thông số cảm biến và tương tác quảng cáo (lượt hiển thị, lượt nhấp)</li>
+                  </ul>
+                </td>
+                <td>
+                  <ul>
+                    <li>Hiển thị quảng cáo Banner, Native, Interstitial, Rewarded hoặc Splash</li>
+                    <li>Thu thập và quản lý tùy chọn đồng ý quảng cáo tại khu vực EEA/UK và các vùng áp dụng luật bảo vệ dữ liệu</li>
+                    <li>Đo lường hiệu quả quảng cáo và chống lưu lượng gian lận</li>
+                    <li><strong>Lưu ý mở ứng dụng:</strong> Khi bạn chủ động nhấn vào quảng cáo, SDK có thể mở <strong>Huawei AppGallery</strong> hoặc <strong>HMS Core (APK)</strong> để hiển thị chi tiết ứng dụng được giới thiệu.</li>
+                  </ul>
+                  Tuyên bố bảo mật chính thức của SDK:<br/>
+                  <a href="https://developer.huawei.com/consumer/en/doc/development/HMSCore-Guides/sdk-data-security-0000001050044967" target="_blank" rel="noopener noreferrer">HUAWEI Ads SDK Personal Data Processing Information</a>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>4. Quản Lý Quyền Riêng Tư Quảng Cáo &amp; Rút Lại Sự Đồng Ý</h2>
+        <ul>
+          <li><strong>Ngay trong ứng dụng Qr Scan:</strong> Bạn có thể xem lại, chuyển đổi giữa quảng cáo cá nhân hóa / không cá nhân hóa hoặc rút lại sự đồng ý bất kỳ lúc nào tại mục <strong>Cài đặt → Quyền riêng tư quảng cáo (Ad privacy)</strong>.</li>
+          <li><strong>Trong cài đặt thiết bị Huawei / Android:</strong> Bạn có thể tắt cá nhân hóa quảng cáo hoặc đặt lại mã OAID trong phần <strong>Cài đặt hệ thống → Quyền riêng tư → Quảng cáo và quyền riêng tư</strong>.</li>
+        </ul>
+
+        <h2>5. Lưu Trữ, An Toàn Liên Kết &amp; Quyền Trẻ Em</h2>
+        <p>
+          Dữ liệu lịch sử chỉ nằm trên điện thoại của bạn cho đến khi bạn xóa hoặc gỡ ứng dụng. Khi quét các liên kết dẫn ra ngoài, Qr Scan hỗ trợ hiển thị tên miền và cảnh báo giao thức (ví dụ HTTP không mã hóa) để bạn kiểm tra trước khi truy cập. Ứng dụng là công cụ tiện ích phổ thông, không nhắm tới trẻ em dưới 13 tuổi.
+        </p>
+
+        <h2>6. Liên Hệ Nhà Phát Triển</h2>
+        <p>Mọi câu hỏi hoặc yêu cầu hỗ trợ liên quan đến quyền riêng tư của <strong>Qr Scan</strong> (<code>com.tz.monster.qr.scan.master</code>), vui lòng liên hệ:</p>
+        <ul>
+          <li><strong>Đơn vị phát triển:</strong> TZ Monster Studio</li>
+          <li><strong>Email hỗ trợ:</strong> <a href="mailto:thanhnguyen9908@gmail.com">thanhnguyen9908@gmail.com</a></li>
+        </ul>
+      </section>
+
+      <!-- ==================== SIMPLIFIED CHINESE ==================== -->
+      <section id="sec-zh" class="lang-section" lang="zh-CN">
+        <div class="meta-bar">
+          <span><strong>应用名称：</strong>Qr Scan</span>
+          <span><strong>应用包名：</strong><code>com.tz.monster.qr.scan.master</code></span>
+          <span><strong>生效日期：</strong>2026年12月07日</span>
+          <span><strong>更新日期：</strong>2026年12月07日</span>
+        </div>
+
+        <p>
+          感谢您使用 <strong>Qr Scan</strong>（以下简称“本应用”或“我们”）。我们高度重视您的个人信息与隐私保护。本《隐私政策》旨在向您清晰说明您在使用本应用时我们如何处理相关数据、各设备权限的具体用途、第三方 SDK 的接入情况，以及您如何随时管理或撤回授权同意。
+        </p>
+
+        <div class="highlight">
+          <strong>本地隐私保护承诺：</strong>本应用<strong>无需注册或登录账号</strong>即可使用。相机实时预览画面、您从相册选取或分享的二维码图片、生成的二维码以及历史记录（最多 200 条）均<strong>仅在您的设备本地完成处理与存储</strong>，不会上传至开发者服务器。
+        </div>
+
+        <h2>一、信息处理与本地存储说明</h2>
+        <ul>
+          <li><strong>相机实时预览画面：</strong>仅在设备内存中通过 CameraX 与离线 ZXing 解码引擎实时识别二维码和条形码，不会录制视频、不会拍照保存，也不会向任何外部服务器传输图像。</li>
+          <li><strong>相册选图与外部应用分享图片：</strong>当您通过系统照片选择器（Photo Picker）选取图片或从其他应用将图片分享至本应用识码时，图片仅在本地解析并在识别完成后立即释放内存。</li>
+          <li><strong>本地历史记录与应用设置：</strong>扫码或保存的记录仅保存在设备本地 Room 数据库中（上限 200 条），深色模式、语言与震动开关保存在本地 DataStore 中。您可随时通过<strong>“设置 → 清空历史记录”</strong>或卸载应用彻底删除。</li>
+          <li><strong>PNG 图片保存与 CSV 导出：</strong>仅在您主动点击“保存 PNG”或“导出历史记录”按钮时在本地生成相应文件。</li>
+        </ul>
+
+        <h2>二、设备权限调用说明</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>权限名称</th>
+                <th>申请时机</th>
+                <th>使用目的与说明</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><code>android.permission.CAMERA</code>（相机权限）</td>
+                <td>用户主动打开实时扫码页面时按需申请</td>
+                <td>用于实时扫描二维码/条形码及控制手电筒补光。若拒绝该权限，仍可正常使用相册识码与二维码生成功能。</td>
+              </tr>
+              <tr>
+                <td><code>android.permission.INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code></td>
+                <td>安装时声明的基础网络权限</td>
+                <td>用于加载华为鲸鸿动能广告（HUAWEI Ads SDK）及用户隐私同意选项，并在您主动点击打开外部链接时访问网络。</td>
+              </tr>
+              <tr>
+                <td><code>android.permission.VIBRATE</code>（震动）</td>
+                <td>安装时声明</td>
+                <td>扫码成功时提供简短触觉震动反馈（可在设置中随时关闭）。</td>
+              </tr>
+              <tr>
+                <td><code>android.permission.WRITE_EXTERNAL_STORAGE</code>（<code>maxSdkVersion="28"</code>）</td>
+                <td>仅限 Android 9（API 28）及以下旧版系统</td>
+                <td>在旧版系统中将生成的二维码 PNG 图片保存至系统相册；Android 10 及以上系统采用分区存储（MediaStore），不申请存储权限。</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>三、第三方 SDK 接入清单（华为鲸鸿动能广告 SDK）</h2>
+        <p>为维持应用的免费提供与持续维护，本应用集成了华为官方广告与合规同意 SDK，具体信息披露如下：</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>SDK 名称与提供方</th>
+                <th>收集/处理的个人信息类型</th>
+                <th>使用目的与关联启动说明</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <strong>HUAWEI Ads SDK（鲸鸿动能广告 SDK）</strong><br/>
+                  (<code>com.huawei.hms:ads-prime</code> 与 <code>ads-consent</code>)<br/><br/>
+                  <strong>提供方：</strong>华为软件技术有限公司（Huawei Software Technologies Co., Ltd.）
+                </td>
+                <td>
+                  <ul>
+                    <li>开放匿名设备标识符（<strong>OAID</strong>）</li>
+                    <li>设备信息（设备型号、操作系统版本、屏幕尺寸、系统语言与地区设置）</li>
+                    <li>网络信息（IP 地址、网络连接类型、运营商信息、WLAN 状态）</li>
+                    <li>应用基本信息、传感器参数及广告互动数据（广告展示、点击与转化事件）</li>
+                  </ul>
+                </td>
+                <td>
+                  <ul>
+                    <li>程序化广告展示（横幅、原生、插屏、激励或开屏广告）</li>
+                    <li>在适用地区（如欧洲经济区 EEA/UK 等）收集与管理用户广告授权同意</li>
+                    <li>广告归因统计与反作弊安全保护</li>
+                    <li><strong>关联启动说明：</strong>当您主动点击或交互广告内容时，SDK 可能会唤起<strong>华为应用市场（AppGallery）</strong>或 <strong>HMS Core（APK）</strong>以展示应用详情或完成您发起的下载操作。</li>
+                  </ul>
+                  官方隐私声明链接：<br/>
+                  <a href="https://developer.huawei.com/consumer/cn/doc/development/HMSCore-Guides/sdk-data-security-0000001050044967" target="_blank" rel="noopener noreferrer">华为广告 SDK 个人信息处理说明</a>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>四、广告隐私管理与撤回同意方式</h2>
+        <ul>
+          <li><strong>应用内撤回授权：</strong>您可随时在本应用内前往<strong>“设置 → 广告隐私（Ad privacy）”</strong>查看、切换个性化/非个性化广告选项，或撤回您的广告隐私同意。</li>
+          <li><strong>系统级 OAID 管理：</strong>您也可在手机系统<strong>“设置 → 隐私 → 广告与隐私”</strong>（或<em>“设置 → HMS Core → 广告”</em>）中开启“限制广告跟踪”或重置 OAID。</li>
+        </ul>
+
+        <h2>五、未成年人保护与联系我们</h2>
+        <p>
+          本应用为通用效率工具，不面向未满 13 周岁（或您所在司法辖区规定的最低年龄）的儿童设计。如您对本《隐私政策》或数据处理有任何疑问、意见或建议，请通过以下方式联系我们：
+        </p>
+        <ul>
+          <li><strong>开发者名称：</strong>TZ Monster Studio</li>
+          <li><strong>联系邮箱：</strong><a href="mailto:thanhnguyen9908@gmail.com">thanhnguyen9908@gmail.com</a></li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2026 Qr Scan (<code>com.tz.monster.qr.scan.master</code>). All rights reserved.
+  </footer>
+
+  <script>
+    function setLang(lang) {
+      var supported = ['en', 'vi', 'zh'];
+      if (supported.indexOf(lang) === -1) lang = 'en';
+      document.querySelectorAll('.lang-section').forEach(function (el) {
+        el.classList.toggle('active', el.id === 'sec-' + lang);
+      });
+      document.querySelectorAll('.lang-btn').forEach(function (btn) {
+        btn.classList.toggle('active', btn.getAttribute('data-lang') === lang);
+      });
+      document.documentElement.lang = lang === 'zh' ? 'zh-CN' : lang;
+      try {
+        history.replaceState(null, '', '?lang=' + lang);
+      } catch (e) {}
+    }
+    (function initLang() {
+      var params = new URLSearchParams(window.location.search);
+      var q = (params.get('lang') || '').toLowerCase();
+      if (q === 'vi' || q === 'zh' || q === 'en') {
+        setLang(q);
+      }
+    })();
+  </script>
+</body>
+</html>
